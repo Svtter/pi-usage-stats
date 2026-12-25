@@ -68,4 +68,4 @@ Runs the unit tests with Node's built-in test runner (`node:test`, no dependenci
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

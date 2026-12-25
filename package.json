@@ -3,7 +3,7 @@
 	"version": "1.1.0",
 	"description": "Footer status for the pi coding agent: prompt-cache hit rate and output token speed",
 	"keywords": ["pi-package"],
-	"license": "MIT",
+	"license": "SEE LICENSE IN LICENSE",
 	"type": "module",
 	"scripts": {
 		"test": "node --experimental-strip-types --test 'tests/*.test.ts'"
